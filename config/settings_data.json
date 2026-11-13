@@ -359,6 +359,7 @@
           },
           "slide_dec3bp": {
             "type": "slide",
+            "disabled": true,
             "settings": {
               "background_image": "shopify://shop_images/5.png",
               "title": "",
