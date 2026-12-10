@@ -305,9 +305,10 @@
         "blocks": {
           "slide_BCpHtq": {
             "type": "slide",
+            "disabled": true,
             "settings": {
               "background_image": "shopify://shop_images/Website_-_Home_Page_Banner_e2d4c963-8304-4f27-a6ee-b2fe6c2ac2ae.png",
-              "title": "]",
+              "title": "",
               "text": "",
               "color": "#ffffff",
               "link": "",
@@ -385,7 +386,6 @@
           },
           "slide_dec3bp": {
             "type": "slide",
-            "disabled": true,
             "settings": {
               "background_image": "shopify://shop_images/5.png",
               "title": "",
